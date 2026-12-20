@@ -1,4 +1,4 @@
-# Day 4 : Text-Fu, Redirection & Piping
+# Day 4 : Text Processing, Redirection, Piping & Special Permissions
 
 ## Redirection & Pipes
 - `>` : Redirects command output into a file, creating the file or overwriting existing content (e.g., `echo "User Rishabh logged in" > test.log`).
